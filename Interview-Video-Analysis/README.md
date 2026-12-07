@@ -1,10 +1,5 @@
 # Interview Video Analysis
 
-[![Stars](https://img.shields.io/github/stars/harivilasp/Interview-Video-Analysis?style=flat-square)](https://github.com/harivilasp/Interview-Video-Analysis/stargazers)
-[![Forks](https://img.shields.io/github/forks/harivilasp/Interview-Video-Analysis?style=flat-square)](https://github.com/harivilasp/Interview-Video-Analysis/network)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/harivilasp/Interview-Video-Analysis)
-
 An open-source platform that automates video interview evaluation using computer vision, speech analysis, and NLP. Designed to help hiring companies screen candidates more objectively and help candidates practice and improve.
 
 ![System Architecture](hiring_dependency.png)
@@ -91,12 +86,3 @@ npm start
 - [ ] More sophisticated semantic resume matching (sentence transformers)
 - [ ] Analytics dashboard with cross-candidate comparisons
 - [ ] Docker Compose setup for one-command local deployment
-
-## Contributors
-
-- [Hari Vilas Panjwani](https://github.com/harivilasp)
-- [Ayush Kumar](https://github.com/ayush1920)
-
-## License
-
-MIT License — see [LICENSE](LICENSE) for details.
